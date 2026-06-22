@@ -24,7 +24,6 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      
       debugShowCheckedModeBanner: false,
       title: 'Flutter Demo',
       theme: Apptheme.darkTheme,
@@ -33,7 +32,7 @@ class MyApp extends StatelessWidget {
         OnBoarding.routeName: (context) => OnBoarding(),
         layout_screen.routeName: (context) => layout_screen(),
         QuranDetails.routeName: (context) => QuranDetails(),
-        hadithdetails.routeName:(context)=>hadithdetails()
+        hadithdetails.routeName: (context) => hadithdetails(),
       },
       initialRoute: splash_screen.routeName,
     );
